@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1851226_hello_0.admin" name="x_1851226_hello_0.admin">a2d713eec3d8031080913132b4013170</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 09:35:52</sys_created_on>
+        <sys_id>26d713eec3d8031080913132b4013175</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>a2d713eec3d8031080913132b4013170</sys_name>
+        <sys_package display_value="Hello World" source="x_1851226_hello_0">e6d713eec3d8031080913132b401312b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hello World">e6d713eec3d8031080913132b401312b</sys_scope>
+        <sys_update_name>sys_embedded_help_role_26d713eec3d8031080913132b4013175</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 09:35:52</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
